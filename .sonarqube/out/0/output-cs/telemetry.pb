@@ -1,0 +1,1 @@
+BR5C:\Cursocs\BlogPessoal\BlogPessoal\BlogPessoal.csprojòCSharp12

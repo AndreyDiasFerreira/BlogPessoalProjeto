@@ -1,0 +1,6 @@
+sonar.projectKey=blog-pessoal-dotnet
+sonar.projectName=Blog Pessoal Backend ASP.NET Core
+sonar.host.url=http://localhost:9000
+sonar.login=sqp_b39a50e16790816bd67a6f82f6d1bb2bf9acda16
+sonar.sourceEncoding=UTF-8
+sonar.sources=.

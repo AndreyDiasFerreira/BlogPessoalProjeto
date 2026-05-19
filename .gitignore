@@ -1,0 +1,21 @@
+﻿# Pastas de compilados (não devem ir para o GitHub)
+[Bb]in/
+[Oo]bj/
+
+# Pastas de configuração do Visual Studio
+.vs/
+.vscode/
+
+# Arquivos de configurações locais do utilizador
+*.user
+*.userosscache
+*.suo
+*.userprefs
+
+# Arquivos de log, temporários e de cache
+*.log
+*.tmp
+*.temp
+
+# Arquivos de ambiente local (importante para não subir chaves de API!)
+appsettings.Local.json
